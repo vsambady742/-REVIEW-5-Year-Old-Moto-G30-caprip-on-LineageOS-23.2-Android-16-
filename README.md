@@ -27,7 +27,7 @@ Animations are normal (not laggy)
 
 General usage (YouTube, browsing, music) is fine
 
-**Battery & Charging** * 🔋 
+**Battery & Charging** 🔋 
 
 No abnormal drain, Charging works perfectly with Motorola TurboPower
 
